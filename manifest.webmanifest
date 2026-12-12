@@ -1,0 +1,19 @@
+{
+  "name": "KI Money Machine",
+  "short_name": "Money Machine",
+  "description": "Business Workbench für Produktideen, Marketing, Kontakte, Aufgaben und Finanzen.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#091321",
+  "theme_color": "#091321",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
