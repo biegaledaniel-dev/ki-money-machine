@@ -1,0 +1,12 @@
+{
+  "name": "Haushaltsplaner – Dein Zuhause im Griff",
+  "short_name": "Haushaltsplaner",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101b18",
+  "theme_color": "#14251f",
+  "description": "Dein eigener Haushaltsplaner mit Budget, Rechnungen, Einkaufsliste, Aufgaben und Sparzielen.",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
