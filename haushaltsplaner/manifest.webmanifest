@@ -1,0 +1,19 @@
+{
+  "name": "Haushaltsplaner",
+  "short_name": "Haushalt",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101b18",
+  "theme_color": "#14251f",
+  "description": "Budget, Rechnungen, Einkauf und Aufgaben für deinen Haushalt.",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
